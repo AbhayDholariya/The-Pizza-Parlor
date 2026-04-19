@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup | The Pizza Parlor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-page">
+
+    <div class="auth-card">
+        <a href="index.html" style="display: flex; justify-content: center; margin-bottom: 20px;">
+            <div class="brand-logo" style="font-size: 1.5rem;">
+                <i class="fas fa-pizza-slice"></i>
+                THE PIZZA <span>PARLOR</span>
+            </div>
+        </a>
+        
+        <h2>Create Your Account</h2>
+        <form id="signup-form">
+            <div class="form-group">
+                <label for="fullname"><i class="fas fa-user" style="margin-right: 8px;"></i> Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+                <label for="email"><i class="fas fa-envelope" style="margin-right: 8px;"></i> Email ID</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <label for="password"><i class="fas fa-lock" style="margin-right: 8px;"></i> Password</label>
+                <input type="password" id="password" placeholder="Enter password" required>
+            </div>
+            <div class="form-group">
+                <label for="confirm-password"><i class="fas fa-lock" style="margin-right: 8px;"></i> Confirm Password</label>
+                <input type="password" id="confirm-password" placeholder="Confirm password" required>
+            </div>
+            <div style="margin-bottom: 20px; font-size: 0.85rem;">
+                <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: #666;">
+                    <input type="checkbox" style="width: auto;" required> I agree to the <a href="#" style="color: var(--primary-red);">Terms & Conditions</a>
+                </label>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account</button>
+        </form>
+
+        <div class="auth-links">
+            <p>Already have an account? <a href="login.html">Login Now</a></p>
+        </div>
+
+        <div style="margin-top: 30px; text-align: center;">
+            <p style="font-size: 0.8rem; color: #888; margin-bottom: 15px;">Or Signup with</p>
+            <div style="display: flex; justify-content: center; gap: 15px;">
+                <a href="#" class="social-links" style="margin-top: 0; width: 45px; height: 45px;"><i class="fab fa-google"></i></a>
+                <a href="#" class="social-links" style="margin-top: 0; width: 45px; height: 45px;"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
