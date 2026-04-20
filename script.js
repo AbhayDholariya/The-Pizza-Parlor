@@ -1,5 +1,125 @@
+// --- Common Header & Footer HTML ---
+const commonHeader = `
+    <nav>
+        <a href="index.html" class="brand-logo">
+            <i class="fas fa-pizza-slice"></i>
+            THE PIZZA <span>PARLOR</span>
+        </a>
+        
+        <ul class="nav-links">
+            <li><a href="index.html" id="nav-home">Home</a></li>
+            <li><a href="menu.html" id="nav-menu">Menu</a></li>
+            <li><a href="franchise-enquiry.html" id="nav-franchise">Franchise Enquiry</a></li>
+            <li><a href="contact.html" id="nav-contact">Contact Us</a></li>
+        </ul>
+
+        <div class="search-container">
+            <input type="text" placeholder="Search pizzas..." id="menu-search-header">
+            <i class="fas fa-search"></i>
+        </div>
+
+        <div class="auth-btns" id="header-auth-btns">
+            <a href="login.html" class="auth-btn"><i class="fas fa-user"></i> Login</a>
+            <a href="signup.html" class="auth-btn"><i class="fas fa-user-plus"></i> Signup</a>
+        </div>
+
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+`;
+
+const commonFooter = `
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>About Us</h4>
+            <p>The Pizza Parlor is a premium pizza brand committed to quality and taste. We serve the best wood-fired pizzas in town.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="franchise-enquiry.html">Franchise</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="#">FAQs</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Responsibility</h4>
+            <ul>
+                <li><a href="#">Sustainability</a></li>
+                <li><a href="#">Health & Nutrition</a></li>
+                <li><a href="#">Community Support</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Contact Info</h4>
+            <p><i class="fas fa-map-marker-alt"></i> 123 Pizza Street, Foodie City, FC 12345</p>
+            <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+            <p><i class="fas fa-envelope"></i> hello@pizzaparlor.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 The Pizza Parlor. All rights reserved. | Crafted for Pizza Lovers</p>
+    </div>
+`;
+
 document.addEventListener('DOMContentLoaded', () => {
     
+    // --- Inject Header & Footer ---
+    const headerEl = document.querySelector('header');
+    const footerEl = document.querySelector('footer');
+    
+    if (headerEl) headerEl.innerHTML = commonHeader;
+    if (footerEl) footerEl.innerHTML = commonFooter;
+
+    // --- Active Link Highlighting ---
+    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+    const navLinksList = {
+        'index.html': 'nav-home',
+        'menu.html': 'nav-menu',
+        'franchise-enquiry.html': 'nav-franchise',
+        'contact.html': 'nav-contact'
+    };
+    
+    if (navLinksList[currentPath]) {
+        const activeLink = document.getElementById(navLinksList[currentPath]);
+        if (activeLink) activeLink.classList.add('active');
+    }
+
+    // --- User Login State ---
+    const user = JSON.parse(localStorage.getItem('pizzaUser'));
+    const authBtnsContainer = document.getElementById('header-auth-btns');
+    
+    if (user && authBtnsContainer) {
+        authBtnsContainer.innerHTML = `
+            <div class="user-profile" style="display: flex; align-items: center; gap: 10px;">
+                <span style="font-weight: 600; color: var(--primary-red);">Hello, ${user.name}</span>
+                <button id="logout-btn" class="auth-btn" style="border: none; background: none; cursor: pointer; color: #888;"><i class="fas fa-sign-out-alt"></i> Logout</button>
+            </div>
+        `;
+
+        document.getElementById('logout-btn').addEventListener('click', () => {
+            localStorage.removeItem('pizzaUser');
+            window.location.reload();
+        });
+    }
+
+    // --- Order Now Alert ---
+    document.addEventListener('click', (e) => {
+        if (e.target.classList.contains('btn-primary') && e.target.textContent.trim() === 'Order Now') {
+            alert('Your order has been placed successfully! 🍕\nThank you for choosing The Pizza Parlor.');
+        }
+        if (e.target.classList.contains('btn-yellow') && e.target.textContent.trim() === 'Order Now') {
+             alert('Your order has been placed successfully! 🍕\nThank you for choosing The Pizza Parlor.');
+        }
+    });
+
     // --- Mobile Menu Toggle ---
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
     const navLinks = document.querySelector('.nav-links');
@@ -100,7 +220,12 @@ document.addEventListener('DOMContentLoaded', () => {
         loginForm.addEventListener('submit', (e) => {
             e.preventDefault();
             const email = document.getElementById('email').value;
-            alert(`Welcome back! Logging in as ${email}... (Mock Logic)`);
+            const name = email.split('@')[0]; // Simple mock name extraction
+            
+            // Save mock user to localStorage
+            localStorage.setItem('pizzaUser', JSON.stringify({ name: name, email: email }));
+            
+            alert(`Welcome back, ${name}! Redirecting to home...`);
             window.location.href = 'index.html';
         });
     }
@@ -110,6 +235,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (signupForm) {
         signupForm.addEventListener('submit', (e) => {
             e.preventDefault();
+            const fullname = document.getElementById('fullname').value;
+            const email = document.getElementById('email').value;
             const password = document.getElementById('password').value;
             const confirmPassword = document.getElementById('confirm-password').value;
             
@@ -118,8 +245,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
 
-            alert('Account created successfully! Redirecting to login...');
-            window.location.href = 'login.html';
+            // Save mock user to localStorage
+            localStorage.setItem('pizzaUser', JSON.stringify({ name: fullname, email: email }));
+
+            alert(`Account created successfully for ${fullname}! Redirecting to home...`);
+            window.location.href = 'index.html';
         });
     }
 

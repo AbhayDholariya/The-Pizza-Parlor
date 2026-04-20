@@ -4,50 +4,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login | The Pizza Parlor</title>
+    <link rel="icon" href="pizza.webp">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body class="auth-page">
+<body>
 
-    <div class="auth-card">
-        <a href="index.html" style="display: flex; justify-content: center; margin-bottom: 20px;">
-            <div class="brand-logo" style="font-size: 1.5rem;">
-                <i class="fas fa-pizza-slice"></i>
-                THE PIZZA <span>PARLOR</span>
-            </div>
-        </a>
-        
-        <h2>Welcome Back</h2>
-        <form id="login-form">
-            <div class="form-group">
-                <label for="email"><i class="fas fa-envelope" style="margin-right: 8px;"></i> Email ID</label>
-                <input type="email" id="email" placeholder="Enter your email" required>
-            </div>
-            <div class="form-group">
-                <label for="password"><i class="fas fa-lock" style="margin-right: 8px;"></i> Password</label>
-                <input type="password" id="password" placeholder="Enter your password" required>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; font-size: 0.85rem;">
-                <label style="display: flex; align-items: center; gap: 5px; cursor: pointer;">
-                    <input type="checkbox" style="width: auto;"> Remember me
-                </label>
-                <a href="#" style="color: var(--primary-red);">Forgot Password?</a>
-            </div>
-            <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
-        </form>
+    <!-- Header Placeholder -->
+    <header></header>
 
-        <div class="auth-links">
-            <p>Don't have an account? <a href="signup.html">Signup Now</a></p>
+    <section class="auth-section">
+        <div class="auth-card">
+            <a href="index.html" style="display: flex; justify-content: center; margin-bottom: 20px;">
+                <div class="brand-logo" style="font-size: 1.5rem;">
+                    <i class="fas fa-pizza-slice"></i>
+                    THE PIZZA <span>PARLOR</span>
+                </div>
+            </a>
+            
+            <h2>Welcome Back</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope" style="margin-right: 8px;"></i> Email ID</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password"><i class="fas fa-lock" style="margin-right: 8px;"></i> Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; font-size: 0.85rem;">
+                    <label style="display: flex; align-items: center; gap: 5px; cursor: pointer;">
+                        <input type="checkbox" style="width: auto;"> Remember me
+                    </label>
+                    <a href="#" style="color: var(--primary-red);">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+            </form>
+
+            <div class="auth-links">
+                <p>Don't have an account? <a href="signup.html">Signup Now</a></p>
+            </div>
+
+            <div style="margin-top: 30px; text-align: center;">
+                <p style="font-size: 0.8rem; color: #888; margin-bottom: 15px;">Or Login with</p>
+                <div style="display: flex; justify-content: center; gap: 15px;">
+                    <a href="#" class="social-links" style="margin-top: 0; width: 45px; height: 45px;"><i class="fab fa-google"></i></a>
+                    <a href="#" class="social-links" style="margin-top: 0; width: 45px; height: 45px;"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <div style="margin-top: 30px; text-align: center;">
-            <p style="font-size: 0.8rem; color: #888; margin-bottom: 15px;">Or Login with</p>
-            <div style="display: flex; justify-content: center; gap: 15px;">
-                <a href="#" class="social-links" style="margin-top: 0; width: 45px; height: 45px;"><i class="fab fa-google"></i></a>
-                <a href="#" class="social-links" style="margin-top: 0; width: 45px; height: 45px;"><i class="fab fa-facebook-f"></i></a>
-            </div>
-        </div>
-    </div>
+    <!-- Footer Placeholder -->
+    <footer></footer>
 
     <script src="script.js"></script>
 </body>

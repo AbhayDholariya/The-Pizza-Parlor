@@ -4,41 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu | The Pizza Parlor</title>
+    <link rel="icon" href="pizza.webp">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
-    <!-- Header -->
-    <header>
-        <nav>
-            <a href="index.html" class="brand-logo">
-                <i class="fas fa-pizza-slice"></i>
-                THE PIZZA <span>PARLOR</span>
-            </a>
-            
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="menu.html" class="active">Menu</a></li>
-                <li><a href="franchise-enquiry.html">Franchise Enquiry</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
-
-            <div class="search-container">
-                <input type="text" placeholder="Search pizzas..." id="menu-search">
-                <i class="fas fa-search"></i>
-            </div>
-
-            <div class="auth-btns">
-                <a href="login.html" class="auth-btn"><i class="fas fa-user"></i> Login</a>
-                <a href="signup.html" class="auth-btn"><i class="fas fa-user-plus"></i> Signup</a>
-            </div>
-
-            <div class="mobile-menu-btn">
-                <i class="fas fa-bars"></i>
-            </div>
-        </nav>
-    </header>
+    <!-- Header Placeholder -->
+    <header></header>
 
     <!-- Menu Section -->
     <section class="menu-page">
@@ -61,7 +34,7 @@
             <div class="pizza-card" data-category="veg">
                 <div class="pizza-img">
                     <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
-                    <img src="https://cookingitalians.com/wp-content/uploads/2024/11/Margherita-Pizza.jpg" alt="Margherita Pizza">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.Ewtm2jMnbTVKh9zFGsSNuwHaFC?pid=Api&P=0&h=180" alt="Margherita Pizza">
                     <span class="pizza-badge">Bestseller</span>
                 </div>
                 <div class="pizza-info">
@@ -77,7 +50,7 @@
             <!-- Pizza 2 -->
             <div class="pizza-card" data-category="spicy">
                 <div class="pizza-img">
-                    <img src="https://cookingitalians.com/wp-content/uploads/2024/11/Pepperoni-Pizza.jpg" alt="Pepperoni Pizza">
+                    <img src="https://images.unsplash.com/photo-1593504049359-74330189a345?auto=format&fit=crop&q=80&w=600" alt="Pepperoni Pizza">
                     <span class="pizza-badge">Hot</span>
                 </div>
                 <div class="pizza-info">
@@ -94,6 +67,7 @@
             <div class="pizza-card" data-category="veg">
                 <div class="pizza-img">
                     <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=600" alt="Veggie Pizza">
+                    <span class="pizza-badge">Crispy</span>
                 </div>
                 <div class="pizza-info">
                     <h3>Farmhouse Special</h3>
@@ -106,9 +80,9 @@
             </div>
 
             <!-- Pizza 4 -->
-            <div class="pizza-card" data-category="cheese">
+            <div class="pizza-card" data-category="veg cheese">
                 <div class="pizza-img">
-                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=600" alt="Cheese Burst">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.SYVSyCS6j4tLLrSjnXDA9wHaFj?pid=Api&P=0&h=180" alt="Cheese Burst">
                 </div>
                 <div class="pizza-info">
                     <h3>Four Cheese Delight</h3>
@@ -123,7 +97,7 @@
             <!-- Pizza 5 -->
             <div class="pizza-card" data-category="spicy">
                 <div class="pizza-img">
-                    <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&q=80&w=600" alt="Spicy Chicken">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.HhsFCPEhL3kdrIlzPD0SdwHaHa?pid=Api&P=0&h=180" alt="Spicy Chicken">
                 </div>
                 <div class="pizza-info">
                     <h3>Hell Fire Special</h3>
@@ -139,7 +113,7 @@
             <div class="pizza-card" data-category="combo">
                 <div class="pizza-img">
                     <img src="https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&q=80&w=600" alt="Combo">
-                    <span class="pizza-badge">Big Deal</span>
+                    <!-- <span class="pizza-badge">Big Deal</span> -->
                 </div>
                 <div class="pizza-info">
                     <h3>Family Party Pack</h3>
@@ -150,49 +124,107 @@
                     </div>
                 </div>
             </div>
+
+            <!-- Pizza 7 -->
+            <div class="pizza-card" data-category="spicy">
+                <div class="pizza-img">
+                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.z_SzlQUxunuzH0UY5xrVCwHaHa?pid=Api&P=0&h=180" alt="Neapolitan Pizza">
+                </div>
+                <div class="pizza-info">
+                    <h3>Neapolitan Pizza</h3>
+                    <p>Soft, thin crust pizza baked in a wood-fired oven.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$14.99</span>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pizza 8 -->
+            <div class="pizza-card" data-category="veg">
+                <div class="pizza-img">
+                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
+                    <img src="https://thumbs.dreamstime.com/b/pizza-quattro-formaggi-photograph-delicious-served-restaurant-bucharest-romania-39071311.jpg" alt="Quattro Formaggi">
+                </div>
+                <div class="pizza-info">
+                    <h3>Quattro Formaggi</h3>
+                    <p>Rich & creamy pizza made with a blend of four different cheeses.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$15.99</span>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pizza 9 -->
+            <div class="pizza-card" data-category="spicy">
+                <div class="pizza-img">
+                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.t2rUNpPXG6M-Idjq-7un4QHaE5?pid=Api&P=0&h=180" alt="Chicago Deep-Dish">
+                </div>
+                <div class="pizza-info">
+                    <h3>Chicago Deep-Dish</h3>
+                    <p>Thick, pie-like pizza loaded with cheese, meat, and chunky tomato sauce.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$18.99</span>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pizza 10 -->
+            <div class="pizza-card" data-category="veg">
+                <div class="pizza-img">
+                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.pg7oaksisFs0dTnwSL6H7AHaHa?pid=Api&P=0&h=180" alt="Spinach & Feta Pizza">
+                </div>
+                <div class="pizza-info">
+                    <h3>Spinach & Feta Pizza</h3>
+                    <p>Healthy and flavorful pizza with spinach, feta cheese, and herbs.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$11.99</span>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pizza 11 -->
+            <div class="pizza-card" data-category="veg">
+                <div class="pizza-img">
+                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.mlAc1De_0YwD0gmv_FdjpQHaE8?pid=Api&P=0&h=180" alt="Veggie Supreme Pizza">
+                </div>
+                <div class="pizza-info">
+                    <h3>Veggie Supreme Pizza</h3>
+                    <p>Loaded with capsicum, onions, olives, mushrooms, and sweet corn.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$12.99</span>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pizza 12 -->
+            <div class="pizza-card" data-category="cheese">
+                <div class="pizza-img">
+                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.o3xnBBDGMvMtBP9T8j1HdQHaEA?pid=Api&P=0&h=180" alt="Extra Cheese Burst">
+                </div>
+                <div class="pizza-info">
+                    <h3>Extra Cheese Burst</h3>
+                    <p>Ultra-cheesy pizza with a gooey, cheese-filled crust.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$13.99</span>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-grid">
-            <div class="footer-col">
-                <h4>About Us</h4>
-                <p>The Pizza Parlor is a premium pizza brand committed to quality and taste. We serve the best wood-fired pizzas in town.</p>
-                <div class="social-links">
-                    <a href="#"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                </div>
-            </div>
-            <div class="footer-col">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="menu.html">Menu</a></li>
-                    <li><a href="franchise-enquiry.html">Franchise</a></li>
-                    <li><a href="contact.html">Contact Us</a></li>
-                    <li><a href="#">FAQs</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Responsibility</h4>
-                <ul>
-                    <li><a href="#">Sustainability</a></li>
-                    <li><a href="#">Health & Nutrition</a></li>
-                    <li><a href="#">Community Support</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Contact Info</h4>
-                <p><i class="fas fa-map-marker-alt"></i> 123 Pizza Street, Foodie City, FC 12345</p>
-                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
-                <p><i class="fas fa-envelope"></i> hello@pizzaparlor.com</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 The Pizza Parlor. All rights reserved. | Crafted for Pizza Lovers</p>
-        </div>
-    </footer>
+    <!-- Footer Placeholder -->
+    <footer></footer>
 
     <script src="script.js"></script>
 </body>

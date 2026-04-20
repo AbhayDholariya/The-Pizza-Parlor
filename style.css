@@ -371,13 +371,13 @@ section {
     box-shadow: var(--shadow);
 }
 
-.auth-page {
-    min-height: calc(100vh - 200px);
+.auth-section {
+    min-height: calc(100vh - 100px);
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-green) 100%);
-    padding: 20px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://img.freepik.com/free-vector/hand-drawn-pizza-pattern-background_23-2150905263.jpg') center/cover no-repeat;
+    padding: 80px 20px;
 }
 
 .auth-card {
