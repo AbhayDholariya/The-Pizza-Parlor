@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="style.css">
     <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
 
@@ -15,28 +17,23 @@
     <header></header>
 
     <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
+    <section class="hero" data-aos="zoom-out">
+        <div class="hero-content" data-aos="fade-up">
             <h1>Experience the Real <br> Taste of Italy</h1>
-            <p>Crafted with love, topped with fresh ingredients & baked to perfection in our traditional stone ovens. <br> Welcome to the home of authentic pizzas.</p>
-            <!-- <div class="hero-btns"> -->
-                <!-- <a href="menu.html" class="btn btn-primary">View Menu</a> -->
-                <!-- <a href="menu.html" class="btn btn-yellow">Order Now</a> -->
-                <!-- <a href="franchise-enquiry.html" class="btn btn-secondary">Franchise Enquiry</a> -->
-            <!-- </div> -->
+            <p>Crafted with love, topped with fresh ingredients & baked to perfection in our traditional stone ovens. Welcome to the home of authentic pizzas.</p>
         </div>
     </section>
 
     <!-- Featured Section -->
     <section class="featured">
-        <div class="section-title">
+        <div class="section-title" data-aos="fade-down">
             <h2>Our Signature Pizzas</h2>
             <p>Hand-picked favorites that our customers love the most.</p>
         </div>
 
         <div class="featured-grid">
             <!-- Pizza 1 -->
-            <div class="pizza-card">
+            <div class="pizza-card" data-aos="flip-left">
                 <div class="pizza-img">
                     <img src="https://tse4.mm.bing.net/th/id/OIP.Ewtm2jMnbTVKh9zFGsSNuwHaFC?pid=Api&P=0&h=180" alt="Margherita Pizza">
                     <span class="pizza-badge">Bestseller</span>
@@ -52,7 +49,7 @@
             </div>
 
             <!-- Pizza 2 -->
-            <div class="pizza-card">
+            <div class="pizza-card" data-aos="flip-up">
                 <div class="pizza-img">
                     <img src="https://images.unsplash.com/photo-1593504049359-74330189a345?auto=format&fit=crop&q=80&w=600" alt="Pepperoni Pizza">
                     <span class="pizza-badge">Hot</span>
@@ -68,7 +65,7 @@
             </div>
 
             <!-- Pizza 3 -->
-            <div class="pizza-card">
+            <div class="pizza-card" data-aos="flip-right">
                 <div class="pizza-img">
                     <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=600" alt="Veggie Pizza">
                     <span class="pizza-badge">Crispy</span>
@@ -83,27 +80,26 @@
                 </div>
             </div>
         </div>
-        <br>
-        <a href="menu.html" style="padding: 42.5%;">
-            <h2 class="btn btn-primary" style="padding: 12px 30px;">View More</h2>
-        </a>
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="menu.html" class="btn btn-primary" style="padding: 12px 50px; font-size: 1.1rem;">View More</a>
+        </div>
     </section>
 
     <!-- About Section -->
-    <section class="about" style="background-color: #fff;">
+    <section class="about" style="background-color: #fff;" data-aos="fade-up">
         <div class="section-title">
             <h2>The Parlor Story</h2>
         </div>
         <div style="max-width: 800px; margin: 0 auto; text-align: center;">
             <p style="margin-bottom: 20px; font-size: 1.1rem; color: #555;">Founded in 1995, The Pizza Parlor has been dedicated to bringing the authentic taste of wood-fired pizzas to your neighborhood. We believe in using only the freshest locally-sourced ingredients and time-honored techniques.</p>
             <p style="font-size: 1.1rem; color: #555;">From our signature thin crust to our famous cheese burst, every bite is a celebration of flavor and quality. Join us in our journey of serving happiness, one slice at a time.</p>
-            <!-- <img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&q=80&w=800" alt="Kitchen" style="margin: 40px auto; border-radius: 20px; box-shadow: var(--shadow);"> -->
         </div>
     </section>
 
     <!-- Footer Placeholder -->
     <footer></footer>
 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

@@ -27,6 +27,7 @@ body {
     color: var(--dark-gray);
     line-height: 1.6;
     overflow-x: hidden;
+    perspective: 1000px;
 }
 
 h1, h2, h3, h4, .brand-logo {
@@ -49,6 +50,34 @@ img {
     display: block;
 }
 
+@keyframes rotatePizza {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Animated Icons on Hover */
+.nav-links li a:hover i,
+.auth-btn:hover i,
+.social-links a:hover i {
+    animation: iconBounce 0.5s ease infinite alternate;
+}
+
+@keyframes iconBounce {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-5px); }
+}
+
+/* Pulse animation for important icons */
+.pizza-badge i, .contact-info-item i {
+    animation: iconPulse 2s infinite;
+}
+
+@keyframes iconPulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.2); opacity: 0.8; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
 .btn {
     display: inline-block;
     padding: 12px 30px;
@@ -58,6 +87,11 @@ img {
     transition: var(--transition);
     border: none;
     text-align: center;
+    transform-style: preserve-3d;
+}
+
+.btn:hover {
+    transform: translateY(-5px) translateZ(10px);
 }
 
 .btn-primary {
@@ -271,17 +305,23 @@ section {
     border-radius: 20px;
     overflow: hidden;
     box-shadow: var(--shadow);
-    transition: var(--transition);
+    transition: transform 0.1s ease, box-shadow 0.3s ease;
+    transform-style: preserve-3d;
 }
 
 .pizza-card:hover {
-    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.pizza-card > * {
+    transform: translateZ(20px);
 }
 
 .pizza-img {
     height: 220px;
     overflow: hidden;
     position: relative;
+    transform: translateZ(30px);
 }
 
 .pizza-img img {
@@ -314,6 +354,24 @@ section {
 .pizza-info h3 {
     margin-bottom: 10px;
     font-size: 1.3rem;
+    transform: translateZ(40px);
+}
+
+/* Floating 3D Elements */
+.floating-item {
+    position: absolute;
+    pointer-events: none;
+    z-index: 1;
+    animation: float3D 6s ease-in-out infinite;
+    opacity: 0.2;
+    font-size: 2rem;
+    color: var(--primary-red);
+}
+
+@keyframes float3D {
+    0%, 100% { transform: translate3d(0, 0, 0) rotateX(0) rotateY(0); }
+    33% { transform: translate3d(20px, -50px, 100px) rotateX(20deg) rotateY(20deg); }
+    66% { transform: translate3d(-20px, 20px, -50px) rotateX(-20deg) rotateY(-20deg); }
 }
 
 .pizza-info p {
@@ -533,13 +591,44 @@ footer {
 }
 
 /* Responsive */
+@media (max-width: 1024px) {
+    header {
+        padding: 10px 3%;
+    }
+    
+    .nav-links {
+        gap: 15px;
+    }
+    
+    .nav-links li a {
+        font-size: 0.85rem;
+    }
+}
+
 @media (max-width: 992px) {
+    header {
+        padding: 10px 5%;
+    }
+
     .hero-content h1 {
         font-size: 3rem;
     }
     
     .nav-links {
         display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        padding: 20px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        border-top: 1px solid var(--light-gray);
+    }
+
+    .nav-links.show {
+        display: flex;
     }
     
     .mobile-menu-btn {
@@ -549,22 +638,81 @@ footer {
     .search-container {
         display: none;
     }
+
+    .featured-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
 }
 
 @media (max-width: 768px) {
+    .hero {
+        height: auto;
+        padding: 120px 5% 80px;
+    }
+
     .hero-content h1 {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
     }
     
+    .hero-content p {
+        font-size: 1rem;
+    }
+
     .hero-btns {
         flex-direction: column;
+        gap: 15px;
     }
     
+    .hero-btns .btn {
+        width: 100%;
+    }
+
     .section-title h2 {
-        font-size: 2rem;
+        font-size: 1.8rem;
     }
     
     .form-container {
-        padding: 20px;
+        padding: 25px 20px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-logo {
+        font-size: 1.4rem;
+    }
+
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .section-title h2 {
+        font-size: 1.6rem;
+    }
+
+    .pizza-card {
+        max-width: 100%;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-col h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .social-links {
+        justify-content: center;
     }
 }

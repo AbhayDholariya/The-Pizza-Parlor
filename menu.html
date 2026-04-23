@@ -7,6 +7,8 @@
     <link rel="icon" href="pizza.webp">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
 
@@ -21,19 +23,20 @@
         </div>
 
         <!-- Filters -->
-        <div class="menu-filters">
+        <div class="menu-filters" data-aos="fade-up">
             <button class="filter-btn active" data-category="all">All Pizzas</button>
-            <button class="filter-btn" data-category="veg">Veg Pizza</button>
+            <button class="filter-btn" data-category="veg"> Veg Pizza</button>
             <button class="filter-btn" data-category="cheese">Cheese Burst</button>
-            <button class="filter-btn" data-category="spicy">Spicy Special</button>
-            <button class="filter-btn" data-category="combo">Combo Offers</button>
+            <button class="filter-btn" data-category="spicy"> Spicy Special</button>
+            <button class="filter-btn" data-category="combo"> Combo Offers</button>
         </div>
 
         <div class="featured-grid" id="menu-grid">
-            <!-- Pizza 1 -->
-            <div class="pizza-card" data-category="veg">
+            
+            <!-- --- VEG PIZZAS --- -->
+            
+            <div class="pizza-card" data-category="veg" data-aos="zoom-in-up">
                 <div class="pizza-img">
-                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
                     <img src="https://tse4.mm.bing.net/th/id/OIP.Ewtm2jMnbTVKh9zFGsSNuwHaFC?pid=Api&P=0&h=180" alt="Margherita Pizza">
                     <span class="pizza-badge">Bestseller</span>
                 </div>
@@ -47,24 +50,7 @@
                 </div>
             </div>
 
-            <!-- Pizza 2 -->
-            <div class="pizza-card" data-category="spicy">
-                <div class="pizza-img">
-                    <img src="https://images.unsplash.com/photo-1593504049359-74330189a345?auto=format&fit=crop&q=80&w=600" alt="Pepperoni Pizza">
-                    <span class="pizza-badge">Hot</span>
-                </div>
-                <div class="pizza-info">
-                    <h3>Double Pepperoni</h3>
-                    <p>Loaded with spicy pepperoni and extra mozzarella cheese.</p>
-                    <div class="pizza-footer">
-                        <span class="pizza-price">$14.99</span>
-                        <button class="btn btn-primary">Order Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Pizza 3 -->
-            <div class="pizza-card" data-category="veg">
+            <div class="pizza-card" data-category="veg" data-aos="zoom-in-up">
                 <div class="pizza-img">
                     <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=600" alt="Veggie Pizza">
                     <span class="pizza-badge">Crispy</span>
@@ -79,10 +65,9 @@
                 </div>
             </div>
 
-            <!-- Pizza 4 -->
-            <div class="pizza-card" data-category="veg cheese">
+            <div class="pizza-card" data-category="veg cheese" data-aos="zoom-in-up">
                 <div class="pizza-img">
-                    <img src="https://tse2.mm.bing.net/th/id/OIP.SYVSyCS6j4tLLrSjnXDA9wHaFj?pid=Api&P=0&h=180" alt="Cheese Burst">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.SYVSyCS6j4tLLrSjnXDA9wHaFj?pid=Api&P=0&h=180" alt="Four Cheese Delight">
                 </div>
                 <div class="pizza-info">
                     <h3>Four Cheese Delight</h3>
@@ -94,57 +79,8 @@
                 </div>
             </div>
 
-            <!-- Pizza 5 -->
-            <div class="pizza-card" data-category="spicy">
+            <div class="pizza-card" data-category="veg cheese" data-aos="zoom-in-up">
                 <div class="pizza-img">
-                    <img src="https://tse3.mm.bing.net/th/id/OIP.HhsFCPEhL3kdrIlzPD0SdwHaHa?pid=Api&P=0&h=180" alt="Spicy Chicken">
-                </div>
-                <div class="pizza-info">
-                    <h3>Hell Fire Special</h3>
-                    <p>Ghost pepper sauce, spicy chicken, jalapeños, and red chilies.</p>
-                    <div class="pizza-footer">
-                        <span class="pizza-price">$15.99</span>
-                        <button class="btn btn-primary">Order Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Pizza 6 -->
-            <div class="pizza-card" data-category="combo">
-                <div class="pizza-img">
-                    <img src="https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&q=80&w=600" alt="Combo">
-                    <!-- <span class="pizza-badge">Big Deal</span> -->
-                </div>
-                <div class="pizza-info">
-                    <h3>Family Party Pack</h3>
-                    <p>2 Large Pizzas, 1 Garlic Bread, and 1.5L Coke.</p>
-                    <div class="pizza-footer">
-                        <span class="pizza-price">$29.99</span>
-                        <button class="btn btn-primary">Order Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Pizza 7 -->
-            <div class="pizza-card" data-category="spicy">
-                <div class="pizza-img">
-                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
-                    <img src="https://tse4.mm.bing.net/th/id/OIP.z_SzlQUxunuzH0UY5xrVCwHaHa?pid=Api&P=0&h=180" alt="Neapolitan Pizza">
-                </div>
-                <div class="pizza-info">
-                    <h3>Neapolitan Pizza</h3>
-                    <p>Soft, thin crust pizza baked in a wood-fired oven.</p>
-                    <div class="pizza-footer">
-                        <span class="pizza-price">$14.99</span>
-                        <button class="btn btn-primary">Order Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Pizza 8 -->
-            <div class="pizza-card" data-category="veg">
-                <div class="pizza-img">
-                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
                     <img src="https://thumbs.dreamstime.com/b/pizza-quattro-formaggi-photograph-delicious-served-restaurant-bucharest-romania-39071311.jpg" alt="Quattro Formaggi">
                 </div>
                 <div class="pizza-info">
@@ -157,26 +93,8 @@
                 </div>
             </div>
 
-            <!-- Pizza 9 -->
-            <div class="pizza-card" data-category="spicy">
+            <div class="pizza-card" data-category="veg" data-aos="zoom-in-up">
                 <div class="pizza-img">
-                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
-                    <img src="https://tse4.mm.bing.net/th/id/OIP.t2rUNpPXG6M-Idjq-7un4QHaE5?pid=Api&P=0&h=180" alt="Chicago Deep-Dish">
-                </div>
-                <div class="pizza-info">
-                    <h3>Chicago Deep-Dish</h3>
-                    <p>Thick, pie-like pizza loaded with cheese, meat, and chunky tomato sauce.</p>
-                    <div class="pizza-footer">
-                        <span class="pizza-price">$18.99</span>
-                        <button class="btn btn-primary">Order Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Pizza 10 -->
-            <div class="pizza-card" data-category="veg">
-                <div class="pizza-img">
-                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
                     <img src="https://tse4.mm.bing.net/th/id/OIP.pg7oaksisFs0dTnwSL6H7AHaHa?pid=Api&P=0&h=180" alt="Spinach & Feta Pizza">
                 </div>
                 <div class="pizza-info">
@@ -189,10 +107,8 @@
                 </div>
             </div>
 
-            <!-- Pizza 11 -->
-            <div class="pizza-card" data-category="veg">
+            <div class="pizza-card" data-category="veg" data-aos="zoom-in-up">
                 <div class="pizza-img">
-                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
                     <img src="https://tse1.mm.bing.net/th/id/OIP.mlAc1De_0YwD0gmv_FdjpQHaE8?pid=Api&P=0&h=180" alt="Veggie Supreme Pizza">
                 </div>
                 <div class="pizza-info">
@@ -205,11 +121,12 @@
                 </div>
             </div>
 
-            <!-- Pizza 12 -->
-            <div class="pizza-card" data-category="cheese">
+            <!-- --- CHEESE BURST --- -->
+            
+            <div class="pizza-card" data-category="veg cheese" data-aos="zoom-in-up">
                 <div class="pizza-img">
-                    <!-- <img src="https://images.unsplash.com/photo-1574129624952-129653f9e4eb?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza"> -->
                     <img src="https://tse2.mm.bing.net/th/id/OIP.o3xnBBDGMvMtBP9T8j1HdQHaEA?pid=Api&P=0&h=180" alt="Extra Cheese Burst">
+                    <span class="pizza-badge">Extra Gooey</span>
                 </div>
                 <div class="pizza-info">
                     <h3>Extra Cheese Burst</h3>
@@ -220,12 +137,90 @@
                     </div>
                 </div>
             </div>
+
+            <!-- --- SPICY SPECIALS --- -->
+            
+            <div class="pizza-card" data-category="spicy" data-aos="zoom-in-up">
+                <div class="pizza-img">
+                    <img src="https://images.unsplash.com/photo-1593504049359-74330189a345?auto=format&fit=crop&q=80&w=600" alt="Double Pepperoni">
+                    <span class="pizza-badge">Hot</span>
+                </div>
+                <div class="pizza-info">
+                    <h3>Double Pepperoni</h3>
+                    <p>Loaded with spicy pepperoni and extra mozzarella cheese.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$14.99</span>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pizza-card" data-category="spicy" data-aos="zoom-in-up">
+                <div class="pizza-img">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.HhsFCPEhL3kdrIlzPD0SdwHaHa?pid=Api&P=0&h=180" alt="Hell Fire Special">
+                    <span class="pizza-badge">Ghost Pepper</span>
+                </div>
+                <div class="pizza-info">
+                    <h3>Hell Fire Special</h3>
+                    <p>Ghost pepper sauce, spicy chicken, jalapeños, and red chilies.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$15.99</span>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pizza-card" data-category="spicy" data-aos="zoom-in-up">
+                <div class="pizza-img">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.z_SzlQUxunuzH0UY5xrVCwHaHa?pid=Api&P=0&h=180" alt="Neapolitan Pizza">
+                </div>
+                <div class="pizza-info">
+                    <h3>Neapolitan Pizza</h3>
+                    <p>Soft, thin crust pizza baked in a wood-fired oven.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$14.99</span>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pizza-card" data-category="spicy" data-aos="zoom-in-up">
+                <div class="pizza-img">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.t2rUNpPXG6M-Idjq-7un4QHaE5?pid=Api&P=0&h=180" alt="Chicago Deep-Dish">
+                </div>
+                <div class="pizza-info">
+                    <h3>Chicago Deep-Dish</h3>
+                    <p>Thick, pie-like pizza loaded with cheese, meat, and chunky tomato sauce.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$18.99</span>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- --- COMBO OFFERS --- -->
+            
+            <div class="pizza-card" data-category="combo" data-aos="zoom-in-up">
+                <div class="pizza-img">
+                    <img src="https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&q=80&w=600" alt="Family Party Pack">
+                    <span class="pizza-badge">Big Deal</span>
+                </div>
+                <div class="pizza-info">
+                    <h3>Family Party Pack</h3>
+                    <p>2 Large Pizzas, 1 Garlic Bread, and 1.5L Coke.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$29.99</span>
+                        <button class="btn btn-primary">Order Now</button>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- Footer Placeholder -->
     <footer></footer>
 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
